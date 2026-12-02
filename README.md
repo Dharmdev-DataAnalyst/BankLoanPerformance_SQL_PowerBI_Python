@@ -80,12 +80,6 @@ The details page provides a loan-level view with fields such as home ownership, 
 - Data visualisation and business-focused storytelling
 - Translating analytical questions into report pages
 
-## Notes
-
-- This is an analytical portfolio project. The classifications and findings are based on the dataset used for the analysis.
-- Good Loan and Bad Loan are the categories defined for this project; they should not be interpreted as an independent credit-risk assessment.
-- Please ensure that any dataset shared publicly does not contain confidential or personally identifiable information.
-
 ## Author
 
 Dharmdev Yadav
